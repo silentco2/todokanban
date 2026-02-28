@@ -1,0 +1,23 @@
+.popup{
+    margin: auto;
+    padding: 1.5rem;
+    background-color: var(--searchbar-background);
+    border: none;
+}
+::backdrop{
+    background-color: var(--backdrop-color);
+    backdrop-filter: blur(10px); 
+}
+.title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 1rem;
+}
+.close{cursor: pointer;}
+.button{
+    display: block;
+    width: 100%;
+    word-spacing: normal;
+}

@@ -1,0 +1,34 @@
+.column{
+    height: 100%;
+    background-color: var(--task-column-background);
+    border-radius: .25rem;
+    padding: 1rem;
+}
+.header{
+    display: flex;
+    align-items: center;
+    height: 1em;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+.color{
+    display: inline-block;
+    height: .75rem;
+    width: .75rem;
+    border-radius: 100%;
+}
+.number{
+    height: 1.25rem;
+    width: 1.25rem;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+    background-color: var(--searchbar-background);
+}
+.button{
+    display: block;
+    width: 100%;
+    word-spacing: normal;
+    border-style: dashed;
+}
